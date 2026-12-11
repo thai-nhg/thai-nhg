@@ -11,7 +11,7 @@ Software Engineering Student @ FPT University | Currently: OJT Participant @ AWS
 
 ### VinFastHappy
 
-A commercial website and internal operations platform for a VinFast electric vehicle business. I built public pages and staff workspaces, designed ASP.NET Core APIs and PostgreSQL data models, implemented access control, and helped deliver the application through CI/CD to staging and production.
+A commercial website and internal operations platform for a VinFast electric vehicle business. I built public pages and staff workspaces, designed ASP.NET Core APIs and PostgreSQL data models, implemented access control and privacy features, built a website insights dashboard with Google Analytics 4 and Search Console, and helped deliver the application through CI/CD to staging and production.
 
 `ASP.NET Core` · `Next.js` · `PostgreSQL` · `Docker` · `Railway` · `Cloudflare`
 
@@ -33,6 +33,8 @@ An academic team project for parking reservations and gate operations. I led the
 
 **Delivery & tools:** Docker, Railway, Cloudflare, GitHub Actions, Git
 
+**Testing:** xUnit, Playwright
+
 ## Currently learning
 
 - Backend engineering and software architecture.
@@ -48,7 +50,7 @@ An academic team project for parking reservations and gate operations. I led the
 
 ### VinFastHappy
 
-Website thương mại và nền tảng vận hành nội bộ cho một doanh nghiệp kinh doanh xe điện VinFast. Tôi xây dựng giao diện công khai và trang dành cho nhân sự, thiết kế API ASP.NET Core và dữ liệu PostgreSQL, triển khai phân quyền và tham gia quy trình CI/CD từ staging đến production.
+Website thương mại và nền tảng vận hành nội bộ cho một doanh nghiệp kinh doanh xe điện VinFast. Tôi xây dựng giao diện công khai và trang dành cho nhân sự, thiết kế API ASP.NET Core và dữ liệu PostgreSQL, triển khai phân quyền và các tính năng về dữ liệu cá nhân, xây dựng dashboard hiệu quả website với Google Analytics 4 và Search Console, và tham gia quy trình CI/CD từ staging đến production.
 
 `ASP.NET Core` · `Next.js` · `PostgreSQL` · `Docker` · `Railway` · `Cloudflare`
 
@@ -69,6 +71,8 @@ Dự án học thuật theo nhóm về đặt chỗ và vận hành bãi đỗ x
 **Frontend:** Next.js, React, TypeScript
 
 **Triển khai và công cụ:** Docker, Railway, Cloudflare, GitHub Actions, Git
+
+**Kiểm thử:** xUnit, Playwright
 
 ## Đang học
 
