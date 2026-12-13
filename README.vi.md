@@ -26,7 +26,7 @@ Web app AI thẩm định rủi ro hợp đồng, làm trong kỳ thực tập A
 
 Bộ công cụ mã nguồn mở dẫn AI coding agent (Claude Code, Codex, Antigravity) đi từ một ý tưởng thô tới bộ tài liệu yêu cầu đã được review: BRS/BRD, StRS/PRD, SRS, và backlog, release plan nếu cần, dựa trên ISO/IEC/IEEE 29148 và EARS. Agent phỏng vấn người dùng, hỏi lại thay vì đoán, và không tự duyệt kết quả của mình. Viết quy tắc và template cho agent, các skill cho agent, và một công cụ Node.js không dùng dependency để cài kit, kiểm tra mã yêu cầu và mở trang đọc trên máy, rồi phát hành lên npm qua GitHub Actions.
 
-`Node.js` · `npm` · `GitHub Actions` · `ISO/IEC/IEEE 29148` · `EARS` · `AI agents`
+`Node.js` · `npm` · `ISO/IEC/IEEE 29148` · `EARS` · `AI agents`
 
 ### agent-crosshand · [PyPI](https://pypi.org/project/agent-crosshand/) · [Mã nguồn](https://github.com/thai-nhg/agent-crosshand) · [Chi tiết](./projects/AgentCrosshand.vi.md)
 
