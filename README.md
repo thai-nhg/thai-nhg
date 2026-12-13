@@ -32,7 +32,7 @@ An open-source kit that guides an AI coding agent (Claude Code, Codex, Antigravi
 
 An open-source kit that lets one AI coding agent (Claude Code, Codex, Antigravity) hand work to other agent CLIs running headless: Codex, Antigravity, Kiro, Copilot, or a CLI the user adds. Workers are read-only by default and print only their answer; when one runs out of quota or is not logged in, the kit moves on to the next agent and tells it what the failed one already did. Wrote the dependency-free Python tool, one adapter per agent CLI, the fallback logic, and a local panel to watch workers and reorder agents, and set up PyPI publishing through GitHub Actions.
 
-`Python` · `uv` · `PyPI` · `GitHub Actions` · `AI agents`
+`Python` · `uv` · `PyPI` · `AI agents`
 
 ### NexPark · [Website](https://www.nexpark.id.vn/) · [Source code](https://github.com/Parking-Management-Team) · [Details](./projects/NexPark.md)
 
