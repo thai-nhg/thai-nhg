@@ -10,6 +10,12 @@
 
 ## Featured projects
 
+### VinFastHappy · [Live website](https://vinfasthappy.com) · [Details](./projects/VinFastHappy.md)
+
+A commercial website and internal operations platform for a VinFast electric vehicle business. Built public pages and staff workspaces, designed ASP.NET Core APIs and PostgreSQL data models, implemented access control and privacy features, built a website insights dashboard with Google Analytics 4 and Search Console, and helped deliver the application through CI/CD to staging and production. *Private commercial source code.*
+
+`ASP.NET Core` · `Next.js` · `PostgreSQL` · `Docker` · `Railway` · `Cloudflare`
+
 ### ContractGuard · [Demo video](https://drive.google.com/file/d/1lg5atzxpuwyemHnPLXWfl-BEFVZmqUXI/view?usp=sharing) · [Source code](https://github.com/ContractGuard-Team/ContractGuard) · [Details](./projects/ContractGuard.md)
 
 An AI contract risk review web app built during the AWS First Cloud AI Journey internship. Users upload a PDF or DOCX contract, see risks in seven areas highlighted on the clauses themselves, and ask an assistant questions that come back with clause citations. Sole software engineer on the team: wrote the requirements and system design, built the C# backend and React frontend, defined the data contract with the AI team's Python worker, and deployed the system on AWS with CDK.
@@ -22,11 +28,11 @@ An open-source kit that guides an AI coding agent (Claude Code, Codex, Antigravi
 
 `Node.js` · `npm` · `GitHub Actions` · `ISO/IEC/IEEE 29148` · `EARS` · `AI agents`
 
-### VinFastHappy · [Live website](https://vinfasthappy.com) · [Details](./projects/VinFastHappy.md)
+### agent-crosshand · [PyPI](https://pypi.org/project/agent-crosshand/) · [Source code](https://github.com/thai-nhg/agent-crosshand) · [Details](./projects/AgentCrosshand.md)
 
-A commercial website and internal operations platform for a VinFast electric vehicle business. Built public pages and staff workspaces, designed ASP.NET Core APIs and PostgreSQL data models, implemented access control and privacy features, built a website insights dashboard with Google Analytics 4 and Search Console, and helped deliver the application through CI/CD to staging and production. *Private commercial source code.*
+An open-source kit that lets one AI coding agent (Claude Code, Codex, Antigravity) hand work to other agent CLIs running headless: Codex, Antigravity, Kiro, Copilot, or a CLI the user adds. Workers are read-only by default and print only their answer; when one runs out of quota or is not logged in, the kit moves on to the next agent and tells it what the failed one already did. Wrote the dependency-free Python tool, one adapter per agent CLI, the fallback logic, and a local panel to watch workers and reorder agents, and set up PyPI publishing through GitHub Actions.
 
-`ASP.NET Core` · `Next.js` · `PostgreSQL` · `Docker` · `Railway` · `Cloudflare`
+`Python` · `uv` · `PyPI` · `GitHub Actions` · `AI agents`
 
 ### NexPark · [Website](https://www.nexpark.id.vn/) · [Source code](https://github.com/Parking-Management-Team) · [Details](./projects/NexPark.md)
 
@@ -36,7 +42,7 @@ An academic team project for parking reservations and gate operations. Led the c
 
 ## Technologies
 
-**Backend & data:** C#, ASP.NET Core, Entity Framework Core, PostgreSQL
+**Backend & data:** C#, Python, ASP.NET Core, Entity Framework Core, PostgreSQL
 
 **Frontend:** Next.js, React, React Router, TypeScript
 

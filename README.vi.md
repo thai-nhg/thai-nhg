@@ -10,6 +10,12 @@
 
 ## Dự án nổi bật
 
+### VinFastHappy · [Website thực tế](https://vinfasthappy.com) · [Chi tiết](./projects/VinFastHappy.vi.md)
+
+Website thương mại và nền tảng vận hành nội bộ cho một doanh nghiệp kinh doanh xe điện VinFast. Xây dựng giao diện công khai và trang dành cho nhân sự, thiết kế API ASP.NET Core và dữ liệu PostgreSQL, triển khai phân quyền và các tính năng về dữ liệu cá nhân, xây dựng dashboard hiệu quả website với Google Analytics 4 và Search Console, và tham gia quy trình CI/CD từ staging đến production. *Mã nguồn thương mại riêng tư.*
+
+`ASP.NET Core` · `Next.js` · `PostgreSQL` · `Docker` · `Railway` · `Cloudflare`
+
 ### ContractGuard · [Video demo](https://drive.google.com/file/d/1lg5atzxpuwyemHnPLXWfl-BEFVZmqUXI/view?usp=sharing) · [Mã nguồn](https://github.com/ContractGuard-Team/ContractGuard) · [Chi tiết](./projects/ContractGuard.vi.md)
 
 Web app AI thẩm định rủi ro hợp đồng, làm trong kỳ thực tập AWS First Cloud AI Journey. Người dùng tải hợp đồng PDF hoặc DOCX lên, xem rủi ro thuộc bảy nhóm được tô ngay trên điều khoản, và hỏi trợ lý AI để nhận câu trả lời kèm dẫn chiếu điều khoản. Là kỹ sư phần mềm duy nhất của nhóm: viết yêu cầu và thiết kế hệ thống, làm backend C# và frontend React, định nghĩa hợp đồng dữ liệu với worker Python của nhóm AI, và triển khai hệ thống lên AWS bằng CDK.
@@ -22,11 +28,11 @@ Bộ công cụ mã nguồn mở dẫn AI coding agent (Claude Code, Codex, Anti
 
 `Node.js` · `npm` · `GitHub Actions` · `ISO/IEC/IEEE 29148` · `EARS` · `AI agents`
 
-### VinFastHappy · [Website thực tế](https://vinfasthappy.com) · [Chi tiết](./projects/VinFastHappy.vi.md)
+### agent-crosshand · [PyPI](https://pypi.org/project/agent-crosshand/) · [Mã nguồn](https://github.com/thai-nhg/agent-crosshand) · [Chi tiết](./projects/AgentCrosshand.vi.md)
 
-Website thương mại và nền tảng vận hành nội bộ cho một doanh nghiệp kinh doanh xe điện VinFast. Xây dựng giao diện công khai và trang dành cho nhân sự, thiết kế API ASP.NET Core và dữ liệu PostgreSQL, triển khai phân quyền và các tính năng về dữ liệu cá nhân, xây dựng dashboard hiệu quả website với Google Analytics 4 và Search Console, và tham gia quy trình CI/CD từ staging đến production. *Mã nguồn thương mại riêng tư.*
+Bộ công cụ mã nguồn mở cho một AI coding agent (Claude Code, Codex, Antigravity) giao việc cho các agent CLI khác chạy headless: Codex, Antigravity, Kiro, Copilot, hoặc CLI người dùng tự thêm. Worker mặc định chỉ được đọc và chỉ in câu trả lời; khi một agent hết quota hoặc chưa đăng nhập, kit chuyển sang agent kế và báo cho nó biết agent trước đã làm được gì. Viết công cụ Python không dùng dependency, một adapter cho mỗi agent CLI, logic chuyển agent, và một panel chạy trên máy để theo dõi worker và sắp xếp thứ tự agent, rồi phát hành lên PyPI qua GitHub Actions.
 
-`ASP.NET Core` · `Next.js` · `PostgreSQL` · `Docker` · `Railway` · `Cloudflare`
+`Python` · `uv` · `PyPI` · `GitHub Actions` · `AI agents`
 
 ### NexPark · [Website](https://www.nexpark.id.vn/) · [Mã nguồn](https://github.com/Parking-Management-Team) · [Chi tiết](./projects/NexPark.vi.md)
 
@@ -36,7 +42,7 @@ Dự án học thuật theo nhóm về đặt chỗ và vận hành bãi đỗ x
 
 ## Công nghệ
 
-**Backend và dữ liệu:** C#, ASP.NET Core, Entity Framework Core, PostgreSQL
+**Backend và dữ liệu:** C#, Python, ASP.NET Core, Entity Framework Core, PostgreSQL
 
 **Frontend:** Next.js, React, React Router, TypeScript
 
