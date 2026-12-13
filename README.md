@@ -18,6 +18,12 @@ An AI contract risk review web app built during the AWS First Cloud AI Journey i
 
 `ASP.NET Core` · `React` · `PostgreSQL` · `AWS CDK` · `ECS Fargate` · `SQS` · `CloudFront`
 
+### Requirements Documentation Kit · [npm](https://www.npmjs.com/package/requirements-documentation-kit) · [Source code](https://github.com/thai-nhg/Requirements-Documentation-Kit) · [Details](./projects/RequirementsDocumentationKit.md)
+
+An open-source kit that guides an AI coding agent (Claude Code, Codex, Antigravity) from a raw idea to a reviewed set of requirements documents: BRS/BRD, StRS/PRD, SRS, and an optional backlog and release plan, based on ISO/IEC/IEEE 29148 and EARS. The agent interviews the user, asks instead of guessing, and never approves its own work. I wrote the agent rules and templates, the agent skills, and a dependency-free Node.js tool that installs the kit, checks requirement IDs, and opens a local reader, and I publish it to npm through GitHub Actions.
+
+`Node.js` · `npm` · `GitHub Actions` · `ISO/IEC/IEEE 29148` · `EARS` · `AI agents`
+
 ### VinFastHappy · [Live website](https://vinfasthappy.com) · [Details](./projects/VinFastHappy.md)
 
 A commercial website and internal operations platform for a VinFast electric vehicle business. Built public pages and staff workspaces, designed ASP.NET Core APIs and PostgreSQL data models, implemented access control and privacy features, built a website insights dashboard with Google Analytics 4 and Search Console, and helped deliver the application through CI/CD to staging and production. *Private commercial source code.*

@@ -18,6 +18,12 @@ Web app AI thẩm định rủi ro hợp đồng, làm trong kỳ thực tập A
 
 `ASP.NET Core` · `React` · `PostgreSQL` · `AWS CDK` · `ECS Fargate` · `SQS` · `CloudFront`
 
+### Requirements Documentation Kit · [npm](https://www.npmjs.com/package/requirements-documentation-kit) · [Mã nguồn](https://github.com/thai-nhg/Requirements-Documentation-Kit) · [Chi tiết](./projects/RequirementsDocumentationKit.vi.md)
+
+Bộ công cụ mã nguồn mở dẫn AI coding agent (Claude Code, Codex, Antigravity) đi từ một ý tưởng thô tới bộ tài liệu yêu cầu đã được review: BRS/BRD, StRS/PRD, SRS, và backlog, release plan nếu cần, dựa trên ISO/IEC/IEEE 29148 và EARS. Agent phỏng vấn người dùng, hỏi lại thay vì đoán, và không tự duyệt kết quả của mình. Tôi viết quy tắc và template cho agent, các skill cho agent, và một công cụ Node.js không dùng dependency để cài kit, kiểm tra mã yêu cầu và mở trang đọc trên máy, rồi phát hành lên npm qua GitHub Actions.
+
+`Node.js` · `npm` · `GitHub Actions` · `ISO/IEC/IEEE 29148` · `EARS` · `AI agents`
+
 ### VinFastHappy · [Website thực tế](https://vinfasthappy.com) · [Chi tiết](./projects/VinFastHappy.vi.md)
 
 Website thương mại và nền tảng vận hành nội bộ cho một doanh nghiệp kinh doanh xe điện VinFast. Xây dựng giao diện công khai và trang dành cho nhân sự, thiết kế API ASP.NET Core và dữ liệu PostgreSQL, triển khai phân quyền và các tính năng về dữ liệu cá nhân, xây dựng dashboard hiệu quả website với Google Analytics 4 và Search Console, và tham gia quy trình CI/CD từ staging đến production. *Mã nguồn thương mại riêng tư.*
