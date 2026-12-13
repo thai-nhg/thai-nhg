@@ -12,6 +12,12 @@ Sinh viên Kỹ thuật phần mềm @ Đại học FPT | Hiện tại: Thực t
 
 ## Dự án nổi bật
 
+### ContractGuard · [Video demo](./assets/ContractGuard/demo.mp4) · [Mã nguồn](https://github.com/ContractGuard-Team/ContractGuard) · [Chi tiết](./projects/ContractGuard.vi.md)
+
+Web app AI thẩm định rủi ro hợp đồng, làm trong kỳ thực tập AWS First Cloud AI Journey. Người dùng tải hợp đồng PDF hoặc DOCX lên, xem rủi ro thuộc bảy nhóm được tô ngay trên điều khoản, và hỏi trợ lý AI để nhận câu trả lời kèm dẫn chiếu điều khoản. Là kỹ sư phần mềm duy nhất của nhóm, tôi viết yêu cầu và thiết kế hệ thống, làm backend C# và frontend React, định nghĩa hợp đồng dữ liệu với worker Python của nhóm AI, và triển khai hệ thống lên AWS bằng CDK.
+
+`ASP.NET Core` · `React` · `PostgreSQL` · `AWS CDK` · `ECS Fargate` · `SQS` · `CloudFront`
+
 ### VinFastHappy · [Website thực tế](https://vinfasthappy.com) · [Chi tiết](./projects/VinFastHappy.vi.md)
 
 Website thương mại và nền tảng vận hành nội bộ cho một doanh nghiệp kinh doanh xe điện VinFast. Xây dựng giao diện công khai và trang dành cho nhân sự, thiết kế API ASP.NET Core và dữ liệu PostgreSQL, triển khai phân quyền và các tính năng về dữ liệu cá nhân, xây dựng dashboard hiệu quả website với Google Analytics 4 và Search Console, và tham gia quy trình CI/CD từ staging đến production. *Mã nguồn thương mại riêng tư.*
@@ -28,8 +34,8 @@ Dự án học thuật theo nhóm về đặt chỗ và vận hành bãi đỗ x
 
 **Backend và dữ liệu:** C#, ASP.NET Core, Entity Framework Core, PostgreSQL
 
-**Frontend:** Next.js, React, TypeScript
+**Frontend:** Next.js, React, React Router, TypeScript
 
-**Triển khai và công cụ:** Docker, Railway, Cloudflare, GitHub Actions, Git
+**Cloud và triển khai:** AWS (CDK, ECS Fargate, S3, SQS, CloudFront, SES), Docker, Railway, Cloudflare, GitHub Actions, Git
 
-**Kiểm thử:** xUnit, Playwright
+**Kiểm thử:** xUnit, Vitest, Playwright
