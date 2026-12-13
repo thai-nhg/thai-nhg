@@ -46,6 +46,6 @@ Dự án học thuật theo nhóm về đặt chỗ và vận hành bãi đỗ x
 
 **Frontend:** Next.js, React, React Router, TypeScript
 
-**Cloud và triển khai:** AWS (CDK, ECS Fargate, S3, SQS, CloudFront, SES), Docker, Railway, Cloudflare, GitHub Actions, Git
+**Cloud và triển khai:** AWS (CDK, ECS Fargate, S3, SQS, CloudFront, SES, EC2, etc), Docker, Railway, Cloudflare, GitHub Actions, Git
 
 **Kiểm thử:** xUnit, Vitest, Playwright
