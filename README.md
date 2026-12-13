@@ -46,6 +46,6 @@ An academic team project for parking reservations and gate operations. Led the c
 
 **Frontend:** Next.js, React, React Router, TypeScript
 
-**Cloud & delivery:** AWS (CDK, ECS Fargate, S3, SQS, CloudFront, SES), Docker, Railway, Cloudflare, GitHub Actions, Git
+**Cloud & delivery:** AWS (CDK, ECS Fargate, S3, SQS, CloudFront, SES, EC2, etc), Docker, Railway, Cloudflare, GitHub Actions, Git
 
 **Testing:** xUnit, Vitest, Playwright
