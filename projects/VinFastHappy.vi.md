@@ -19,18 +19,21 @@ VinFastHappy kết nối website giới thiệu sản phẩm với công việc 
 | **Frontend** | Next.js App Router, React, TypeScript, Tailwind CSS |
 | **Backend** | ASP.NET Core, Entity Framework Core, REST API |
 | **Dữ liệu và hình ảnh** | PostgreSQL trên Neon, Cloudinary |
+| **Tích hợp** | Email giao dịch Brevo, Google Analytics 4, Google Search Console |
 | **Hạ tầng và phát hành** | Cloudflare, Railway, GitHub Actions |
+| **Kiểm thử** | Unit test xUnit, integration test PostgreSQL, end-to-end test Playwright, contract test frontend |
 
 ### Hệ thống hỗ trợ những gì
 
 | Nhóm chức năng | Khả năng |
 |---|---|
-| **Website công khai** | Danh mục và chi tiết xe, tin tức, thông tin cửa hàng và yêu cầu liên hệ. |
-| **Nội dung và sản phẩm** | Quy trình quản lý sản phẩm, danh mục, nội dung website và hình ảnh cho nhân sự. |
-| **Vận hành** | Quản lý cửa hàng và nhân sự, thông báo nội bộ, các trang quản trị yêu cầu khách hàng và đơn hàng. |
-| **Kiểm soát truy cập** | Đăng nhập nhân sự, phân quyền theo vai trò, giới hạn phạm vi dữ liệu, khôi phục mật khẩu và lịch sử thao tác. |
+| **Website công khai** | Danh mục xe có bộ lọc và sắp xếp, chi tiết sản phẩm, tin tức, trang chính sách, thông tin cửa hàng và yêu cầu liên hệ kèm đồng ý xử lý dữ liệu. |
+| **Nội dung và sản phẩm** | Quy trình quản lý sản phẩm, nhóm bộ lọc, danh mục, bài viết, thiết lập website và thư viện Media dùng chung cho nhân sự. |
+| **Vận hành** | Quản lý cửa hàng và nhân sự, thông báo nội bộ, xử lý lead có email thông báo và trang quản trị đơn hàng. |
+| **Hiệu quả website** | Dashboard cho quản lý, kết hợp sự kiện first-party không dùng cookie với dữ liệu Google Analytics 4 và Search Console. |
+| **Kiểm soát truy cập và dữ liệu cá nhân** | Đăng nhập nhân sự, phân quyền theo vai trò, giới hạn dữ liệu theo cửa hàng, khôi phục mật khẩu, lịch sử thao tác, thời hạn lưu trữ và xuất hoặc ẩn danh dữ liệu cá nhân theo yêu cầu. |
 
-Mã nguồn cũng có luồng tài khoản khách hàng, thanh toán và đặt lịch dịch vụ. Các luồng này được kiểm soát bằng cờ phát hành và **chưa thuộc trải nghiệm production công khai** được mô tả ở đây. Những quy trình mới về nội dung và thư viện Media dùng chung đang được phát triển, chưa được xem là đã triển khai.
+Mã nguồn cũng có luồng tài khoản khách hàng, thanh toán và đặt lịch dịch vụ. Các luồng này được kiểm soát bằng cờ phát hành và **chưa thuộc trải nghiệm production công khai** được mô tả ở đây.
 
 ### Công việc tôi thực hiện
 
@@ -38,9 +41,15 @@ Mã nguồn cũng có luồng tài khoản khách hàng, thanh toán và đặt 
 - Phát triển API và tầng nghiệp vụ ASP.NET Core cho sản phẩm, nội dung, cửa hàng, yêu cầu khách hàng và quản trị.
 - Thiết kế dữ liệu quan hệ bằng Entity Framework Core và PostgreSQL, bao gồm migration khi tính năng thay đổi.
 - Triển khai xác thực nhân sự, kiểm tra quyền, khôi phục mật khẩu và khả năng theo dõi lịch sử thao tác.
-- Tích hợp Cloudinary để lưu trữ hình ảnh và thiết lập quy trình từ CI qua staging đến production.
+- Tích hợp Cloudinary để lưu trữ hình ảnh, Brevo để gửi email giao dịch, và thiết lập quy trình từ CI qua staging đến production.
+- Xây dựng dashboard hiệu quả website và các tính năng dữ liệu cá nhân: ghi nhận đồng ý, audit kèm thông tin request, thời hạn lưu trữ và yêu cầu về dữ liệu cá nhân.
+- Viết test tự động ở từng tầng: tầng nghiệp vụ, hành vi trên PostgreSQL, độ phủ phân quyền của API và luồng trên trình duyệt.
 
 ### Kiến trúc
+
+![Kiến trúc production của VinFastHappy](../assets/VinFastHappy/architecture.png)
+
+*File gốc chỉnh sửa được: [architecture.drawio](../assets/VinFastHappy/architecture.drawio)*
 
 ```mermaid
 flowchart LR
@@ -49,9 +58,11 @@ flowchart LR
     Web -->|kết nối dịch vụ riêng| API[ASP.NET Core API trên Railway]
     API --> DB[(PostgreSQL trên Neon)]
     API --> Media[Lưu trữ hình ảnh trên Cloudinary]
+    API --> Mail[Email qua Brevo]
+    API --> Google[GA4 và Search Console]
 ```
 
-Trình duyệt truy cập trang và gửi yêu cầu `/api/*` qua ứng dụng Next.js. Next.js chuyển tiếp yêu cầu API đến dịch vụ ASP.NET Core trong mạng riêng. Dữ liệu nghiệp vụ được lưu trên PostgreSQL; hình ảnh tải lên được lưu trên Cloudinary.
+Trình duyệt truy cập trang và gửi yêu cầu `/api/*` qua ứng dụng Next.js. Next.js chuyển tiếp yêu cầu API đến dịch vụ ASP.NET Core trong mạng riêng. Dữ liệu nghiệp vụ được lưu trên PostgreSQL; hình ảnh tải lên được lưu trên Cloudinary. API gửi email qua Brevo và đọc báo cáo Google Analytics 4, Search Console cho dashboard quản lý.
 
 ### Quy trình phát hành
 

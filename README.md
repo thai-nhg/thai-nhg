@@ -10,7 +10,7 @@ Software Engineering Student @ FPT University | Currently: OJT Participant @ AWS
 
 ### VinFastHappy · [Live website](https://vinfasthappy.com) · [Details](./projects/VinFastHappy.md)
 
-A commercial website and internal operations platform for a VinFast electric vehicle business. I built public pages and staff workspaces, designed ASP.NET Core APIs and PostgreSQL data models, implemented access control, and helped deliver the application through CI/CD to staging and production. *Private commercial source code.*
+A commercial website and internal operations platform for a VinFast electric vehicle business. I built public pages and staff workspaces, designed ASP.NET Core APIs and PostgreSQL data models, implemented access control and privacy features, built a website insights dashboard with Google Analytics 4 and Search Console, and helped deliver the application through CI/CD to staging and production. *Private commercial source code.*
 
 `ASP.NET Core` · `Next.js` · `PostgreSQL` · `Docker` · `Railway` · `Cloudflare`
 
@@ -27,3 +27,5 @@ An academic team project for parking reservations and gate operations. I led the
 **Frontend:** Next.js, React, TypeScript
 
 **Delivery & tools:** Docker, Railway, Cloudflare, GitHub Actions, Git
+
+**Testing:** xUnit, Playwright

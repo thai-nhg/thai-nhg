@@ -10,7 +10,7 @@ Sinh viên Kỹ thuật phần mềm @ Đại học FPT | Hiện tại: Thực t
 
 ### VinFastHappy · [Website thực tế](https://vinfasthappy.com) · [Chi tiết](./projects/VinFastHappy.vi.md)
 
-Website thương mại và nền tảng vận hành nội bộ cho một doanh nghiệp kinh doanh xe điện VinFast. Tôi xây dựng giao diện công khai và trang dành cho nhân sự, thiết kế API ASP.NET Core và dữ liệu PostgreSQL, triển khai phân quyền và tham gia quy trình CI/CD từ staging đến production. *Mã nguồn thương mại riêng tư.*
+Website thương mại và nền tảng vận hành nội bộ cho một doanh nghiệp kinh doanh xe điện VinFast. Tôi xây dựng giao diện công khai và trang dành cho nhân sự, thiết kế API ASP.NET Core và dữ liệu PostgreSQL, triển khai phân quyền và các tính năng về dữ liệu cá nhân, xây dựng dashboard hiệu quả website với Google Analytics 4 và Search Console, và tham gia quy trình CI/CD từ staging đến production. *Mã nguồn thương mại riêng tư.*
 
 `ASP.NET Core` · `Next.js` · `PostgreSQL` · `Docker` · `Railway` · `Cloudflare`
 
@@ -27,3 +27,5 @@ Dự án học thuật theo nhóm về đặt chỗ và vận hành bãi đỗ x
 **Frontend:** Next.js, React, TypeScript
 
 **Triển khai và công cụ:** Docker, Railway, Cloudflare, GitHub Actions, Git
+
+**Kiểm thử:** xUnit, Playwright
