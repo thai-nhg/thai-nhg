@@ -15,7 +15,7 @@ VinFastHappy brings the customer-facing catalog and the team's daily operations 
 | | |
 |---|---|
 | **Product** | Public website with role-based internal workspaces |
-| **Contribution** | Full-stack development across UI, APIs, data modeling, authentication, and deployment |
+| **Role** | Sole developer: requirements, system design, UI, APIs, data modeling, authentication, testing, deployment, and production operation |
 | **Frontend** | Next.js App Router, React, TypeScript, Tailwind CSS |
 | **Backend** | ASP.NET Core, Entity Framework Core, REST APIs |
 | **Data and media** | PostgreSQL on Neon, Cloudinary |
@@ -35,13 +35,16 @@ VinFastHappy brings the customer-facing catalog and the team's daily operations 
 
 The codebase also contains customer accounts, checkout, and service booking flows. These are controlled by release flags and are **not part of the public production experience** described here.
 
-### Key contributions
+### What I built
 
+I built and run the whole application alone, from requirements to production:
+
+- Wrote the requirements and design documents (BRD, PRD, SRS, design system) that the system is built from.
 - Built responsive public pages and role-specific workspaces with Next.js, React, and TypeScript.
 - Developed ASP.NET Core endpoints and application services for catalog, content, branches, customer requests, and administration.
 - Modeled relational data with Entity Framework Core and PostgreSQL, including migrations for evolving features.
 - Implemented staff authentication, permission checks, password recovery, and audit visibility.
-- Integrated Cloudinary for media and Brevo for transactional email, and set up the delivery path across CI, staging, and production.
+- Integrated Cloudinary for media and Brevo for transactional email, and built the delivery path across CI, staging, and production.
 - Built the website insights dashboard and the privacy features: consent capture, audit with request metadata, retention, and personal-data requests.
 - Wrote automated tests at each layer: application services, PostgreSQL behavior, API permission coverage, and browser flows.
 

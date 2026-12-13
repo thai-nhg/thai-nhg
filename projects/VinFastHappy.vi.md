@@ -15,7 +15,7 @@ VinFastHappy kết nối website giới thiệu sản phẩm với công việc 
 | | |
 |---|---|
 | **Sản phẩm** | Website công khai và các trang quản trị theo vai trò |
-| **Đóng góp** | Phát triển toàn hệ thống: giao diện, API, mô hình dữ liệu, xác thực và triển khai |
+| **Vai trò** | Lập trình viên duy nhất: phân tích yêu cầu, thiết kế hệ thống, giao diện, API, mô hình dữ liệu, xác thực, kiểm thử, triển khai và vận hành production |
 | **Frontend** | Next.js App Router, React, TypeScript, Tailwind CSS |
 | **Backend** | ASP.NET Core, Entity Framework Core, REST API |
 | **Dữ liệu và hình ảnh** | PostgreSQL trên Neon, Cloudinary |
@@ -35,13 +35,16 @@ VinFastHappy kết nối website giới thiệu sản phẩm với công việc 
 
 Mã nguồn cũng có luồng tài khoản khách hàng, thanh toán và đặt lịch dịch vụ. Các luồng này được kiểm soát bằng cờ phát hành và **chưa thuộc trải nghiệm production công khai** được mô tả ở đây.
 
-### Công việc đảm nhận
+### Những gì tôi xây dựng
 
+Tôi một mình xây dựng và vận hành toàn bộ ứng dụng, từ phân tích yêu cầu đến production:
+
+- Viết tài liệu yêu cầu và thiết kế (BRD, PRD, SRS, design system) làm nền cho hệ thống.
 - Xây dựng các trang công khai đáp ứng nhiều kích thước màn hình và trang làm việc theo vai trò bằng Next.js, React và TypeScript.
 - Phát triển API và tầng nghiệp vụ ASP.NET Core cho sản phẩm, nội dung, cửa hàng, yêu cầu khách hàng và quản trị.
 - Thiết kế dữ liệu quan hệ bằng Entity Framework Core và PostgreSQL, bao gồm migration khi tính năng thay đổi.
 - Triển khai xác thực nhân sự, kiểm tra quyền, khôi phục mật khẩu và khả năng theo dõi lịch sử thao tác.
-- Tích hợp Cloudinary để lưu trữ hình ảnh, Brevo để gửi email giao dịch, và thiết lập quy trình từ CI qua staging đến production.
+- Tích hợp Cloudinary để lưu trữ hình ảnh, Brevo để gửi email giao dịch, và xây dựng quy trình từ CI qua staging đến production.
 - Xây dựng dashboard hiệu quả website và các tính năng dữ liệu cá nhân: ghi nhận đồng ý, audit kèm thông tin request, thời hạn lưu trữ và yêu cầu về dữ liệu cá nhân.
 - Viết test tự động ở từng tầng: tầng nghiệp vụ, hành vi trên PostgreSQL, độ phủ phân quyền của API và luồng trên trình duyệt.
 

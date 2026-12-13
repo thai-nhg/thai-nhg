@@ -12,7 +12,7 @@
 
 ### VinFastHappy · [Website thực tế](https://vinfasthappy.com) · [Chi tiết](./projects/VinFastHappy.vi.md)
 
-Website thương mại và nền tảng vận hành nội bộ cho một doanh nghiệp kinh doanh xe điện VinFast. Xây dựng giao diện công khai và trang dành cho nhân sự, thiết kế API ASP.NET Core và dữ liệu PostgreSQL, triển khai phân quyền và các tính năng về dữ liệu cá nhân, xây dựng dashboard hiệu quả website với Google Analytics 4 và Search Console, và tham gia quy trình CI/CD từ staging đến production. *Mã nguồn thương mại riêng tư.*
+Website thương mại và nền tảng vận hành nội bộ cho một doanh nghiệp kinh doanh xe điện VinFast. Một mình phát triển toàn bộ hệ thống từ đầu đến cuối: phân tích yêu cầu và thiết kế hệ thống, giao diện công khai và trang dành cho nhân sự bằng Next.js, API ASP.NET Core và dữ liệu PostgreSQL, phân quyền và các tính năng về dữ liệu cá nhân, dashboard hiệu quả website với Google Analytics 4 và Search Console, test tự động, và quy trình CI/CD đưa ứng dụng lên staging và production. *Mã nguồn thương mại riêng tư.*
 
 `ASP.NET Core` · `Next.js` · `PostgreSQL` · `Docker` · `Railway` · `Cloudflare`
 

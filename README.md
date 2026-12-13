@@ -12,7 +12,7 @@
 
 ### VinFastHappy · [Live website](https://vinfasthappy.com) · [Details](./projects/VinFastHappy.md)
 
-A commercial website and internal operations platform for a VinFast electric vehicle business. Built public pages and staff workspaces, designed ASP.NET Core APIs and PostgreSQL data models, implemented access control and privacy features, built a website insights dashboard with Google Analytics 4 and Search Console, and helped deliver the application through CI/CD to staging and production. *Private commercial source code.*
+A commercial website and internal operations platform for a VinFast electric vehicle business. Sole developer, building the whole system end to end: requirements and system design, public pages and staff workspaces in Next.js, ASP.NET Core APIs and PostgreSQL data models, access control and privacy features, a website insights dashboard with Google Analytics 4 and Search Console, automated tests, and the CI/CD pipeline that ships it to staging and production. *Private commercial source code.*
 
 `ASP.NET Core` · `Next.js` · `PostgreSQL` · `Docker` · `Railway` · `Cloudflare`
 
