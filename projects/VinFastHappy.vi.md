@@ -15,7 +15,7 @@ VinFastHappy kết nối website giới thiệu sản phẩm với công việc 
 | | |
 |---|---|
 | **Sản phẩm** | Website công khai và các trang quản trị theo vai trò |
-| **Đóng góp của tôi** | Phát triển toàn hệ thống: giao diện, API, mô hình dữ liệu, xác thực và triển khai |
+| **Đóng góp** | Phát triển toàn hệ thống: giao diện, API, mô hình dữ liệu, xác thực và triển khai |
 | **Frontend** | Next.js App Router, React, TypeScript, Tailwind CSS |
 | **Backend** | ASP.NET Core, Entity Framework Core, REST API |
 | **Dữ liệu và hình ảnh** | PostgreSQL trên Neon, Cloudinary |
@@ -35,7 +35,7 @@ VinFastHappy kết nối website giới thiệu sản phẩm với công việc 
 
 Mã nguồn cũng có luồng tài khoản khách hàng, thanh toán và đặt lịch dịch vụ. Các luồng này được kiểm soát bằng cờ phát hành và **chưa thuộc trải nghiệm production công khai** được mô tả ở đây.
 
-### Công việc tôi thực hiện
+### Công việc đảm nhận
 
 - Xây dựng các trang công khai đáp ứng nhiều kích thước màn hình và trang làm việc theo vai trò bằng Next.js, React và TypeScript.
 - Phát triển API và tầng nghiệp vụ ASP.NET Core cho sản phẩm, nội dung, cửa hàng, yêu cầu khách hàng và quản trị.

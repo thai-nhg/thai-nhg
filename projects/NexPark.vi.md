@@ -23,7 +23,7 @@ NexPark là giao diện web của Parking Building Management System (PBMS). H�
 | | |
 |---|---|
 | **Sản phẩm** | Cổng dành cho tài xế và các trang vận hành bãi xe theo vai trò |
-| **Đóng góp của tôi** | Phụ trách chính backend luồng check-in/check-out; viết tài liệu, đề xuất feature và hướng giải quyết có thảo luận cùng nhóm; hỗ trợ các luồng khác và làm UI demo cơ bản |
+| **Đóng góp** | Phụ trách chính backend luồng check-in/check-out; viết tài liệu, đề xuất feature và hướng giải quyết có thảo luận cùng nhóm; hỗ trợ các luồng khác và làm UI demo cơ bản |
 | **Frontend** | Next.js App Router, React, TypeScript, Tailwind CSS |
 | **Backend** | ASP.NET Core (.NET 10), C#, REST API, Entity Framework Core |
 | **Dữ liệu** | PostgreSQL; EF Core migrations |
@@ -41,7 +41,7 @@ NexPark là giao diện web của Parking Building Management System (PBMS). H�
 
 Vé tháng mới có một phần cấu trúc dữ liệu và mã nguồn, **chưa phải luồng người dùng hoàn chỉnh từ đầu đến cuối**. Bản demo chưa điều khiển barie vật lý. Một số API vẫn cần hoàn thiện phân quyền và đồng bộ hợp đồng với frontend trước khi dùng trong production.
 
-### Công việc tôi thực hiện
+### Công việc đảm nhận
 
 - Phụ trách chính backend của luồng xe vào/ra: API và tầng nghiệp vụ ghi nhận check-in, quản lý phiên gửi xe đang hoạt động và xử lý check-out.
 - Kết nối luồng này với dữ liệu booking, phương tiện, vị trí đỗ, thẻ và thanh toán để trình diễn quy trình tại cổng từ đầu đến cuối.

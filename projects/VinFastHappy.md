@@ -15,7 +15,7 @@ VinFastHappy brings the customer-facing catalog and the team's daily operations 
 | | |
 |---|---|
 | **Product** | Public website with role-based internal workspaces |
-| **My contribution** | Full-stack development across UI, APIs, data modeling, authentication, and deployment |
+| **Contribution** | Full-stack development across UI, APIs, data modeling, authentication, and deployment |
 | **Frontend** | Next.js App Router, React, TypeScript, Tailwind CSS |
 | **Backend** | ASP.NET Core, Entity Framework Core, REST APIs |
 | **Data and media** | PostgreSQL on Neon, Cloudinary |
@@ -35,7 +35,7 @@ VinFastHappy brings the customer-facing catalog and the team's daily operations 
 
 The codebase also contains customer accounts, checkout, and service booking flows. These are controlled by release flags and are **not part of the public production experience** described here.
 
-### My work
+### Key contributions
 
 - Built responsive public pages and role-specific workspaces with Next.js, React, and TypeScript.
 - Developed ASP.NET Core endpoints and application services for catalog, content, branches, customer requests, and administration.

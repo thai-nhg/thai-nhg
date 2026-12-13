@@ -23,7 +23,7 @@ NexPark is the web interface for the Parking Building Management System (PBMS). 
 | | |
 |---|---|
 | **Product** | Driver portal and role-based parking operations workspaces |
-| **My contribution** | Led the backend check-in/check-out flow; drafted project documentation and feature/solution proposals with team input; supported other flows and built basic demo UI |
+| **Contribution** | Led the backend check-in/check-out flow; drafted project documentation and feature/solution proposals with team input; supported other flows and built basic demo UI |
 | **Frontend** | Next.js App Router, React, TypeScript, Tailwind CSS |
 | **Backend** | ASP.NET Core (.NET 10), C#, REST APIs, Entity Framework Core |
 | **Data** | PostgreSQL; EF Core migrations |
@@ -41,7 +41,7 @@ NexPark is the web interface for the Parking Building Management System (PBMS). 
 
 Monthly subscriptions have partial data and code support but are **not a complete end-to-end user flow**. Physical barrier control is outside the implemented demo. Authorization coverage and some frontend–backend contracts still need work before production use.
 
-### My work
+### Key contributions
 
 - Took primary responsibility for the vehicle check-in/check-out backend flow: the API and service logic that records entry, manages an active parking session, and processes exit.
 - Connected that flow to related booking, vehicle, parking-space, card, and payment data so the gate workflow could be demonstrated end to end.
