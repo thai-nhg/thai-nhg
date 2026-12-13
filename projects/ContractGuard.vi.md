@@ -10,7 +10,7 @@ Doanh nghiệp nhỏ thường ký hợp đồng 20–50 trang mà không có b�
 
 ### Demo
 
-[▶ Xem video demo (6 phút, phụ đề tiếng Việt)](../assets/ContractGuard/demo.mp4)
+[▶ Xem video demo (6 phút, phụ đề tiếng Việt)](https://drive.google.com/file/d/1lg5atzxpuwyemHnPLXWfl-BEFVZmqUXI/view?usp=sharing)
 
 Video đi qua các bước: đăng ký, tổ chức, tải hợp đồng lên, tiến độ phân tích, kết quả, hợp đồng được tô màu, trợ lý AI, phiên bản, xuất báo cáo, duyệt hợp đồng và quản lý thành viên.
 
@@ -18,8 +18,8 @@ Video đi qua các bước: đăng ký, tổ chức, tải hợp đồng lên, t
 
 | | |
 |---|---|
-| **Nhóm** | 1 kỹ sư phần mềm (tôi), 3 kỹ sư AI, 1 thành viên an toàn thông tin |
-| **Vai trò của tôi** | Kỹ sư phần mềm duy nhất của nhóm: yêu cầu và thiết kế hệ thống, toàn bộ web app (backend và frontend), hạ tầng AWS, CI/CD, hợp đồng dữ liệu với worker AI |
+| **Nhóm** | 1 kỹ sư phần mềm, 3 kỹ sư AI, 1 thành viên an toàn thông tin |
+| **Vai trò** | Kỹ sư phần mềm duy nhất của nhóm: yêu cầu và thiết kế hệ thống, toàn bộ web app (backend và frontend), hạ tầng AWS, CI/CD, hợp đồng dữ liệu với worker AI |
 | **Frontend** | React 19, React Router 8 (framework mode, build tĩnh), TypeScript, Vite, Tailwind CSS, react-pdf, docx-preview |
 | **Backend** | .NET 10, ASP.NET Core minimal API, ASP.NET Core Identity, Entity Framework Core, QuestPDF, Open XML SDK, kiểm tra JSON Schema |
 | **Dữ liệu** | PostgreSQL + pgvector trên Supabase; local dùng Postgres trong Docker |
@@ -86,6 +86,6 @@ Pull request → CI (backend, frontend, e2e, bảo mật) → merge
 
 ### Phạm vi và giới hạn
 
-- Worker AI (xử lý tài liệu, agent, kho pháp luật) do nhóm AI làm, nằm ở repo riêng. Case study này mô tả phần việc của tôi.
+- Worker AI (xử lý tài liệu, agent, kho pháp luật) do nhóm AI làm, nằm ở repo riêng. Case study này mô tả phần kỹ thuật phần mềm.
 - Không đọc bản scan (không OCR). Giao diện tiếng Việt; kết quả AI và báo cáo có thể bằng tiếng Anh.
 - Chưa dựng production thật (domain riêng, email production, database riêng).

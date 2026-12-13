@@ -10,7 +10,7 @@ Small businesses often sign 20–50 page contracts without a legal team. Contrac
 
 ### Demo
 
-[▶ Watch the demo video (6 minutes, Vietnamese subtitles)](../assets/ContractGuard/demo.mp4)
+[▶ Watch the demo video (6 minutes, Vietnamese subtitles)](https://drive.google.com/file/d/1lg5atzxpuwyemHnPLXWfl-BEFVZmqUXI/view?usp=sharing)
 
 The video walks through sign-up, organizations, upload, analysis progress, results, the highlighted contract, the assistant, versions, report export, approval, and member management.
 
@@ -18,8 +18,8 @@ The video walks through sign-up, organizations, upload, analysis progress, resul
 
 | | |
 |---|---|
-| **Team** | 1 software engineer (me), 3 AI engineers, 1 information security member |
-| **My role** | The team's only software engineer: requirements and system design, the whole web application (backend and frontend), AWS infrastructure, CI/CD, and the data contract with the AI worker |
+| **Team** | 1 software engineer, 3 AI engineers, 1 information security member |
+| **Role** | The team's only software engineer: requirements and system design, the whole web application (backend and frontend), AWS infrastructure, CI/CD, and the data contract with the AI worker |
 | **Frontend** | React 19, React Router 8 (framework mode, static build), TypeScript, Vite, Tailwind CSS, react-pdf, docx-preview |
 | **Backend** | .NET 10, ASP.NET Core minimal APIs, ASP.NET Core Identity, Entity Framework Core, QuestPDF, Open XML SDK, JSON Schema validation |
 | **Data** | PostgreSQL with pgvector on Supabase; Docker Postgres locally |
@@ -86,6 +86,6 @@ Pull request → CI (backend, frontend, e2e, security) → merge
 
 ### Scope and limits
 
-- The AI worker (document processing, agents, legal knowledge base) belongs to the AI team and lives in a separate repository. This case study covers my part.
+- The AI worker (document processing, agents, legal knowledge base) belongs to the AI team and lives in a separate repository. This case study covers the software engineering part.
 - Scanned documents are not supported (no OCR). The interface is in Vietnamese; AI results and reports can be in English.
 - A real production setup (own domain, production email, separate database) was not built.
