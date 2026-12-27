@@ -30,7 +30,7 @@ An open-source kit that guides an AI coding agent (Claude Code, Codex, Antigravi
 
 ### agent-crosshand · [PyPI](https://pypi.org/project/agent-crosshand/) · [Source code](https://github.com/thai-nhg/agent-crosshand) · [Details](./projects/AgentCrosshand.md)
 
-An open-source kit that lets one AI coding agent (Claude Code, Codex, Antigravity) hand work to other agent CLIs running headless: Codex, Antigravity, Kiro, Copilot, or a CLI the user adds. Workers are read-only by default and print only their answer; when one runs out of quota or is not logged in, the kit moves on to the next agent and tells it what the failed one already did. Wrote the dependency-free Python tool, one adapter per agent CLI, the fallback logic, and a local panel to watch workers and reorder agents, and set up PyPI publishing through GitHub Actions.
+An open-source kit that lets one AI coding agent (Claude Code, Codex, Antigravity) hand work to other agent CLIs running headless: Codex, Antigravity, Kiro, Copilot, or a CLI the user adds. Workers are read-only by default and print only their answer; when one runs out of quota or is not logged in, the kit moves on to the next agent and tells it what the failed one already did. On Windows, agents can also message each other in a shared room, each in its own terminal window. Wrote the dependency-free Python tool, one adapter per agent CLI, the fallback logic, and a local panel to watch workers and reorder agents, and set up PyPI publishing through GitHub Actions.
 
 `Python` · `uv` · `PyPI` · `AI agents`
 

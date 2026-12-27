@@ -30,7 +30,7 @@ Bộ công cụ mã nguồn mở dẫn AI coding agent (Claude Code, Codex, Anti
 
 ### agent-crosshand · [PyPI](https://pypi.org/project/agent-crosshand/) · [Mã nguồn](https://github.com/thai-nhg/agent-crosshand) · [Chi tiết](./projects/AgentCrosshand.vi.md)
 
-Bộ công cụ mã nguồn mở cho một AI coding agent (Claude Code, Codex, Antigravity) giao việc cho các agent CLI khác chạy headless: Codex, Antigravity, Kiro, Copilot, hoặc CLI người dùng tự thêm. Worker mặc định chỉ được đọc và chỉ in câu trả lời; khi một agent hết quota hoặc chưa đăng nhập, kit chuyển sang agent kế và báo cho nó biết agent trước đã làm được gì. Viết công cụ Python không dùng dependency, một adapter cho mỗi agent CLI, logic chuyển agent, và một panel chạy trên máy để theo dõi worker và sắp xếp thứ tự agent, rồi phát hành lên PyPI qua GitHub Actions.
+Bộ công cụ mã nguồn mở cho một AI coding agent (Claude Code, Codex, Antigravity) giao việc cho các agent CLI khác chạy headless: Codex, Antigravity, Kiro, Copilot, hoặc CLI người dùng tự thêm. Worker mặc định chỉ được đọc và chỉ in câu trả lời; khi một agent hết quota hoặc chưa đăng nhập, kit chuyển sang agent kế và báo cho nó biết agent trước đã làm được gì. Trên Windows, các agent còn nhắn cho nhau trong một phòng chung, mỗi agent một cửa sổ terminal. Viết công cụ Python không dùng dependency, một adapter cho mỗi agent CLI, logic chuyển agent, và một panel chạy trên máy để theo dõi worker và sắp xếp thứ tự agent, rồi phát hành lên PyPI qua GitHub Actions.
 
 `Python` · `uv` · `PyPI` · `AI agents`
 
