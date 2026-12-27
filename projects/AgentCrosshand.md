@@ -4,7 +4,7 @@
 
 **A kit that lets one AI coding agent hand work to other agent CLIs running headless, and move on to another agent when one runs out of quota**
 
-**Project status:** Personal open-source project, published on PyPI (latest version 1.1.0, December 2026) and on the Agensi skill marketplace.
+**Project status:** Personal open-source project, published on PyPI (latest version 1.2.0, December 2026) and on the Agensi skill marketplace.
 
 A developer often pays for several AI coding agents (Codex, Antigravity, Kiro, Copilot), each with its own quota. This kit lets the main agent, usually Claude Code, give a short brief to another agent's command line tool and get back only its answer. Workers are read-only by default, and the shared context lives in the project's files (`AGENTS.md`, `.handoff/STATE.md`), not in a chat session. When a worker hits its quota or is not logged in, the kit moves on to the next agent and tells it what the failed one had already done. On Windows, agents can also share a room: each runs in its own terminal window and they message each other to work on one goal.
 
@@ -28,7 +28,7 @@ Both demos are simulated: the terminals and the agents' answers are staged; the 
 | **What it is** | A Python command line tool the main agent calls through its shell, a room where agents talk to each other, a probe, a local web panel, and Markdown role and workflow files |
 | **Workers** | Codex, Antigravity `agy`, Kiro, Copilot, or any command line agent the user adds |
 | **Orchestrators** | Claude Code (`/ach-*` commands), Codex (`$ach`), Antigravity (`/ach`) |
-| **Tooling** | Python standard library only (no dependencies), `uv`, `unittest` (148 tests, no real agent calls), plain HTML/CSS/JS for the panel |
+| **Tooling** | Python standard library only (no dependencies), `uv`, `unittest` (154 tests, no real agent calls), plain HTML/CSS/JS for the panel |
 | **Delivery** | GitHub Actions tests on Ubuntu and Windows on every push; a version tag publishes to PyPI with Trusted Publishing and creates a GitHub Release |
 
 ### What the kit does
@@ -40,7 +40,7 @@ Both demos are simulated: the terminals and the agents' answers are staged; the 
 | **Fallback** | Errors are sorted into quota, login, missing tool, a brief the tool cannot take, temporary, and fatal. All but the last move on to the next agent; the reset time in a quota message ("try again in 2h") keeps that agent at the end of the list until then. A circuit breaker cools down an agent that keeps failing. |
 | **Handoff** | The next agent's brief says what the failed one did and which files it changed; with `--write`, those files are kept or reverted. Exit code 5 tells the main agent that no worker is left. |
 | **Safety** | Workers are read-only unless `--write`, and only one writes at a time (a lock file). Briefs are never logged, secret-looking files are left out of `--diff`, and `--gate` reads its test command from a project file, never from an argument. |
-| **Checks** | `--gate` runs the project's tests after a write; `--review` has a different agent review the change read-only. |
+| **Checks** | `--gate` runs the project's tests after a write; `--review` has a different agent review the change read-only, never the one that wrote it. Exit code 6 says that a review did not happen. |
 | **Approvals** | A worker that needs a tool approval or an answer stops with `needs: …` (exit code 4); the main agent approves read-only tools itself, asks the user for the rest, and resumes the session. |
 | **Room** | `room.py` (Windows; Kiro and Antigravity for now) opens each agent in its own real terminal window. They message each other, a lead agent reports the result, and the user can write to them too. Agents are read-only unless one is named as the writer, and permission questions always go to the user. |
 | **Panel** | `probe.py` finds the installed agents and their models without an AI call. A local page shows a map of the agents running now, the open room and its messages, the priority list, custom agents, and the call log, in Vietnamese or English. |
